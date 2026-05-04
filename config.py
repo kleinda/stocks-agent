@@ -1,3 +1,5 @@
-SENDER_EMAIL = "kleinda1960@gmail.com"
-APP_PASSWORD = "mhzu mkcq feqw bfsh"
-TO_EMAIL = "kleinda1960@gmail.com"
+import os
+
+SENDER_EMAIL = os.getenv("SENDER_EMAIL")
+APP_PASSWORD = os.getenv("APP_PASSWORD")
+TO_EMAIL = os.getenv("TO_EMAIL")
