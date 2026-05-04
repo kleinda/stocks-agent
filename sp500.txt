@@ -1,0 +1,6 @@
+AAPL,Apple Inc,Information Technology
+MSFT,Microsoft Corp,Information Technology
+GOOGL,Alphabet Inc,Communication Services
+AMZN,Amazon.com Inc,Consumer Discretionary
+NVDA,NVIDIA Corp,Information Technology
+TSLA,Tesla Inc,Consumer Discretionary
